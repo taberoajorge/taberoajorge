@@ -1,150 +1,60 @@
-<div align="center">
+# Alex Taberoa
 
-# 👋 Hi, I'm Alex Taberoa
+Software engineer building product systems where frontend, backend, and AI meet.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&random=false&width=650&lines=Senior+Full+Stack+Developer;5%2B+Years+of+Experience;React+%7C+Node.js+%7C+PostgreSQL;Building+Scalable+Solutions)](https://git.io/typing-svg)
+I work mostly with TypeScript, React, Node.js, PostgreSQL, and Python. At Outbuild, I build software for construction planning and operations. My recent work includes AI agents, MCP tools, enterprise integrations, observability, and product interfaces that need to stay reliable as the platform grows.
 
-[![Profile Views](https://komarev.com/ghpvc/?username=taberoajorge&label=Profile%20Views&color=0e75b6&style=flat)](https://github.com/taberoajorge)
-[![Bluesky](https://img.shields.io/badge/-Follow-1DA1F2?style=flat&logo=Bluesky&logoColor=white)](https://bsky.app/profile/nyctibiuscode.bsky.social)
+[LinkedIn](https://www.linkedin.com/in/taberoajorge) · [Resume](https://github.com/taberoajorge/taberoajorge/raw/main/assets/jorge-taberoa-ats-cv.pdf) · [Email](mailto:job@taberoa.simplelogin.com)
 
-<br/>
+## What I work on
 
-[![Download Resume](https://img.shields.io/badge/📄_Download_Resume-FF6B6B?style=for-the-badge&logoColor=white)](https://github.com/taberoajorge/taberoajorge/raw/main/assets/jorge-taberoa-ats-cv.pdf)
+- AI features with a clear read → propose → review → confirm → write flow.
+- MCP tools for schedules, planning, and operational context.
+- LangSmith traces, feedback, token and latency metrics, and evaluation gates.
+- React and TypeScript product work, Node.js APIs, PostgreSQL, Redis, and WebSockets.
+- Enterprise integrations with Procore, Autodesk, and Trimble.
+- Reliability work across Sentry, background jobs, distributed tracing, and multi-tenant access control.
 
-</div>
+## Experience
 
----
+### Outbuild — Software Engineer
 
-## 🚀 About Me
+*September 2022 – present · Remote*
 
-I'm a **seasoned Full Stack Developer** with **5+ years of professional experience** building scalable applications for global startups. Self-taught and passionate about creating impactful software solutions, I believe in the **intersection of knowledge** as the path to success.
+I work across the product and platform. Recent projects include CoBuilder and Lookahead AI workflows, schedule reuse through MCP, Procore integrations, Sentry instrumentation, the React 19 and TanStack Query migration, and schedule-to-Lookahead workflows with real-time progress updates.
 
-**🌎 Journey:** 🇻🇪 Venezuela → 🇲🇽 Mexico → 🇺🇸 United States
+### Earlier work
 
-### 💼 Professional Experience
+- **Fracttal — Frontend Developer:** React and TypeScript API tooling, a shared component library, Storybook, and frontend performance work.
+- **Loft MX — Part-time Freelance Full Stack Developer:** Django and React product work, PostgreSQL migrations, and MessageBird integrations.
+- **Ambit Technology — Full Stack Developer:** ERP integrations, AWS Lambda automation, and React/Node.js product development.
 
-- **💻 Outbuild** - Software Engineer | 2nd largest contributor (2,368 commits) on enterprise backend, optimized React/Node.js microservices
-- **⚙️ Fracttal** - Frontend Developer | Architected enterprise component libraries and design systems, developed API portal with React/TypeScript
-- **🏠 Loft MX** - Full Stack Developer | Led full-stack rebranding initiative, integrated MessageBird with Django backend
-- **📊 Ambit Technology** - Full Stack Developer | Enhanced ERP systems, developed AWS solutions, improved UX by 80%
+## Recognition
 
-### 🎯 Current Focus
+- Developer of the Year — Outbuild, 2024
+- Developer of the Year — Outbuild, 2023
 
-- 🔭 Building enterprise-level applications with modern tech stacks
-- 🌱 Advancing expertise in cloud architecture and microservices
-- 💡 Contributing to open source and sharing knowledge
-- 🎯 Open to exciting opportunities and collaborations
+## Selected projects
 
----
+- [LoopForge](https://github.com/taberoajorge/loopforge) — A desktop orchestrator for running long coding tasks with open-source AI coding CLIs, stories, worktrees, and verification.
+- [Ralph](https://github.com/taberoajorge/ralph) — An autonomous agent loop that retries coding stories with guardrails and failure memory.
+- [Booking UI](https://github.com/taberoajorge/booking-ui) — A Lerna monorepo from Platzi Master for a booking-style web application, split into reusable packages for search, places, geolocation, messaging, and administration.
+- [SAIME Script](https://github.com/taberoajorge/saime-script) — A small Python uptime checker that grew into one of my most-used public repositories.
 
-## 🛠️ Tech Stack
+## Tools I use
 
-### Languages
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+**Languages:** TypeScript, JavaScript, Python
 
-### Frontend
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Redux](https://img.shields.io/badge/-Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Styled Components](https://img.shields.io/badge/-Styled_Components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)
-![Vite](https://img.shields.io/badge/-Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Webpack](https://img.shields.io/badge/-Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black)
+**Frontend:** React, Redux, Next.js, Storybook, SCSS, responsive UI, accessibility
 
-### Backend
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Django](https://img.shields.io/badge/-Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+**Backend and data:** Node.js, Express.js, Django, REST APIs, PostgreSQL, MongoDB, Redis, WebSockets
 
-### Databases
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Sequelize](https://img.shields.io/badge/-Sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white)
+**AI and observability:** MCP, agent harnesses, LangSmith, LLM evaluation, Sentry
 
-### DevOps & Tools
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+**Cloud and delivery:** AWS, Docker, Git, CI/CD
 
----
+## A little context
 
-## 🌟 Featured Projects
+I started learning through projects and kept the habit. I still like understanding how things work, writing down what I learn, and turning rough ideas into software someone can actually use.
 
-<div align="center">
-
-[![saime-script](https://github-readme-stats.vercel.app/api/pin/?username=taberoajorge&repo=saime-script&theme=tokyonight&hide_border=true)](https://github.com/taberoajorge/saime-script)
-[![newsletter-buddy](https://github-readme-stats.vercel.app/api/pin/?username=taberoajorge&repo=newsletter-buddy&theme=tokyonight&hide_border=true)](https://github.com/taberoajorge/newsletter-buddy)
-[![advance-react-store](https://github-readme-stats.vercel.app/api/pin/?username=taberoajorge&repo=advance-react-store&theme=tokyonight&hide_border=true)](https://github.com/taberoajorge/advance-react-store)
-[![clean-code-javascript-es](https://github-readme-stats.vercel.app/api/pin/?username=taberoajorge&repo=clean-code-javascript-es&theme=tokyonight&hide_border=true)](https://github.com/taberoajorge/clean-code-javascript-es)
-
-</div>
-
-### 🏆 Notable Achievements
-- **Enterprise Security Architecture** - Multi-tenant system enabling **$68K+ enterprise revenue** (298 commits in 3 weeks)
-- **`saime-script`** - Python monitoring script with **179 stars** ⭐ and **21 forks** 🍴
-- **Enterprise Contributor** - 2nd largest contributor on major enterprise backend (2,368 commits)
-- **Component Libraries** - Architect and creator of multiple production-grade design systems
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=taberoajorge&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app/?user=taberoajorge&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=taberoajorge&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=taberoajorge&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7)
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=taberoajorge&theme=tokyo-night&hide_border=true&area=true)](https://github.com/taberoajorge)
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![Bluesky](https://img.shields.io/badge/Bluesky-1DA1F2?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/nyctibiuscode.bsky.social)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/taberoajorge)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:job@taberoa.simplelogin.com)
-
-</div>
-
----
-
-<div align="center">
-
-### 💭 Quote of the Day
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
----
-
-### ✨ Thanks for visiting!
-
-**📍 Location:** CDMX, Mexico | **📧 Contact:** job@taberoa.simplelogin.com
-
-![Wave](https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg)
-
-</div>
+I am based in Mexico City and open to product-minded engineering work with teams that care about ownership and shipping useful software.
